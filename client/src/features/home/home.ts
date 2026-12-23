@@ -1,0 +1,16 @@
+import { Component, Input, signal} from '@angular/core';
+import { Register } from '../account/register/register';
+import { User } from '../../types/user';
+
+@Component({
+  imports: [Register],
+  selector: 'app-home',
+  styleUrl: './home.css',
+  templateUrl: './home.html',
+})
+export class Home {
+  protected registered = signal(false);
+  setRegister(value : boolean){
+    this.registered.set(value);
+  }
+}
